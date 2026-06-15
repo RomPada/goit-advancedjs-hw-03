@@ -15,12 +15,3 @@ npm run dev
 npm run build
 ```
 
-## Важливо
-
-У файлі `src/js/pixabay-api.js` заміни значення:
-
-```js
-const API_KEY = 'YOUR_PIXABAY_API_KEY';
-```
-
-на власний API-ключ Pixabay.
